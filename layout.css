@@ -1,0 +1,1601 @@
+@media (min-width: 840px) {
+  /******************** web version ************/
+
+  /************** forside ************/
+
+  .få-gode-sparetips-til-hverdagen-boks {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 24px;
+    align-items: center;
+  }
+
+  .tips {
+    grid-column: 2 / 5;
+    text-align: center;
+    font-size: 2rem;
+    grid-row: 1 / 2;
+  }
+
+  .sparegris {
+    grid-column-start: 6;
+    grid-column-end: 8;
+    justify-self: end; /* rykker billedet mod højre */
+  }
+
+  .sparegris img {
+    width: 320px;
+    max-width: 400px;
+    height: auto;
+    grid-row: 1 / 2;
+  }
+
+  section.opskrifter-boks {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    grid-template-rows: 60px auto auto;
+  }
+
+  .opskrifter {
+    grid-column: 4 / 5;
+    justify-self: center;
+  }
+
+  .opskrift-liste-træning {
+    grid-column: 1 / 2;
+    text-align: center;
+  }
+
+  .opskrift-liste-vegetarisk {
+    grid-column: 2 / 4;
+    text-align: center;
+  }
+
+  .opskrift-liste-densoedetand {
+    grid-column: 4 / 5;
+    text-align: center;
+  }
+
+  .opskrift-liste-7verdenshjoerner {
+    grid-column: 5 / 7;
+    text-align: center;
+  }
+
+  .opskrift-liste-vegansk {
+    grid-column: 7 / 8;
+    text-align: center;
+  }
+
+  /********** opskrifter billeder ************/
+
+  .træning {
+    grid-column: 1 / 2;
+    grid-row: 2 / 3;
+    justify-self: center;
+  }
+
+  .vegetarisk {
+    grid-column: 2 / 4;
+    grid-row: 2 / 3;
+    justify-self: center;
+  }
+
+  .den-soede-tand {
+    grid-column: 4 / 5;
+    grid-row: 2 / 3;
+    justify-self: center;
+  }
+
+  .syv-verdenshjoerner {
+    grid-column: 5 / 7;
+    grid-row: 2 / 3;
+    justify-self: center;
+  }
+
+  .vegansk {
+    grid-column: 7 / 8;
+    grid-row: 2 / 3;
+    justify-self: center;
+  }
+
+  /* ...existing code... */
+
+  /******************* madplan for uge 40 på forsiden *****************/
+
+  section.madplan-for-uge-40-bokse {
+    display: grid;
+    grid-template-columns: repeat(8, auto);
+    grid-template-rows: repeat(7, auto);
+  }
+
+  /**************** madplan billeder på forsiden **************/
+
+  .madplan-mandag {
+    grid-column: 1 / 2;
+    grid-row: 2 / 3;
+  }
+
+  .madplan-tirsdag {
+    grid-column: 3 / 4;
+    grid-row: 2 / 3;
+  }
+
+  .madplan-onsdag {
+    grid-column: 5 / 6;
+    grid-row: 2 / 3;
+  }
+
+  .madplan-torsdag {
+    grid-column: 7 / 8;
+    grid-row: 2 / 3;
+  }
+
+  .madplan-fredag {
+    grid-column: 2 / 3;
+    grid-row: 4 / 5;
+  }
+
+  .madplan-lørdag {
+    grid-column: 4 / 5;
+    grid-row: 4 / 5;
+  }
+
+  .madplan-søndag {
+    grid-column: 6 / 7;
+    grid-row: 4 / 5;
+  }
+
+  /**************** ugedage tekst over billeder ***************/
+
+  .mandag {
+    grid-column: 1 / 2;
+    grid-row: 1 / 2;
+  }
+
+  .tirsdag {
+    grid-column: 3 / 4;
+    grid-row: 1 / 2;
+  }
+
+  .onsdag {
+    grid-column: 5 / 6;
+    grid-row: 1 / 2;
+  }
+
+  .torsdag {
+    grid-column: 7 / 8;
+    grid-row: 1 / 2;
+  }
+
+  .fredag {
+    grid-column: 2 / 3;
+    grid-row: 3 / 4;
+  }
+
+  .lørdag {
+    grid-column: 4 / 5;
+    grid-row: 3 / 4;
+  }
+
+  .søndag {
+    grid-column: 6 / 7;
+    grid-row: 3 / 4;
+  }
+
+  /********************* beskrivelse af ret under billeder **************/
+
+  .pasta-med-feta-forside {
+    grid-column: 1 / 2;
+    grid-row: 3 / 4;
+  }
+
+  .koteletter-i-fad-forside {
+    grid-column: 3 / 4;
+    grid-row: 3 / 4;
+  }
+
+  .pork-banh-mi-forside {
+    grid-column: 5 / 6;
+    grid-row: 3 / 4;
+  }
+
+  .tærte-med-tun-forside {
+    grid-column: 7 / 8;
+    grid-row: 3 / 4;
+  }
+
+  .rød-karry-forside {
+    grid-column: 2 / 3;
+    grid-row: 5 / 6;
+  }
+
+  .pastasalat-forside {
+    grid-column: 4 / 5;
+    grid-row: 5 / 6;
+  }
+
+  .pizza-forside {
+    grid-column: 6 / 7;
+    grid-row: 5 / 6;
+  }
+
+  /************** SE MADPLAN KNAP **************/
+
+  .knap {
+    grid-column: 3 / 6;
+    grid-row: 6 / 7;
+  }
+
+  /***************** se madplan grid side ***************/
+
+  .se-madplan-grid {
+    display: grid;
+    grid-template-columns: auto auto;
+    grid-template-rows: repeat(33, auto);
+  }
+
+  /***************** se madplan side tekst *****************/
+
+  .se-madplan-h1 {
+    grid-column: 1 / 2;
+    grid-row: 1 / 2;
+  }
+
+  .se-madplan-h2 {
+    grid-column: 1 / 2;
+    grid-row: 2 / 3;
+  }
+
+  .se-madplan-h3 {
+    grid-column: 1 / 2;
+    grid-row: 3 / 4;
+  }
+
+  .menu-mandag {
+    grid-column: 1 / 2;
+    grid-row: 4 / 5;
+  }
+
+  .menu-tirsdag {
+    grid-column: 1 / 2;
+    grid-row: 5 / 6;
+  }
+
+  .menu-onsdag {
+    grid-column: 1 / 2;
+    grid-row: 6 / 7;
+  }
+
+  .menu-torsdag {
+    grid-column: 1 / 2;
+    grid-row: 7 / 8;
+  }
+
+  .menu-fredag {
+    grid-column: 1 / 2;
+    grid-row: 8 / 9;
+  }
+
+  .menu-lørdag {
+    grid-column: 1 / 2;
+    grid-row: 9 / 10;
+  }
+
+  .menu-søndag {
+    grid-column: 1 / 2;
+    grid-row: 10 / 11;
+  }
+
+  .indkøbsliste {
+    grid-column: 1 / 2;
+    grid-row: 11 / 12;
+  }
+
+  .netto-tilbud {
+    grid-column: 1 / 2;
+    grid-row: 12 / 13;
+  }
+
+  .netto-tilbud-liste {
+    grid-column: 1 / 2;
+    grid-row: 13 / 14;
+  }
+
+  .rema1000-tilbud {
+    grid-column: 1 / 2;
+    grid-row: 14 / 15;
+  }
+
+  .rema1000-tilbud-liste {
+    grid-column: 1 / 2;
+    grid-row: 15 / 16;
+  }
+
+  .ikke-på-tilbud {
+    grid-column: 1 / 2;
+    grid-row: 16 / 17;
+  }
+
+  .ikke-på-tilbud-liste {
+    grid-column: 1 / 2;
+    grid-row: 17 / 18;
+  }
+
+  .du-skal-selv-have {
+    grid-column: 1 / 2;
+    grid-row: 18 / 19;
+  }
+
+  .du-skal-selv-have-liste {
+    grid-column: 1 / 2;
+    grid-row: 19 / 20;
+  }
+
+  .mandag-overskrift {
+    grid-column: 1 / 2;
+    grid-row: 20 / 21;
+  }
+
+  .mandag-opskrift {
+    grid-column: 1 / 2;
+    grid-row: 21 / 22;
+  }
+
+  .tirsdag-overskrift {
+    grid-column: 1 / 2;
+    grid-row: 22 / 23;
+  }
+
+  .tirsdag-opskrift {
+    grid-column: 1 / 2;
+    grid-row: 23 / 24;
+  }
+
+  .onsdag-overskrift {
+    grid-column: 1 / 2;
+    grid-row: 24 / 25;
+  }
+
+  .onsdag-opskrift {
+    grid-column: 1 / 2;
+    grid-row: 25 / 26;
+  }
+
+  .torsdag-overskrift {
+    grid-column: 1 / 2;
+    grid-row: 26 / 27;
+  }
+
+  .torsdag-opskrift {
+    grid-column: 1 / 2;
+    grid-row: 27 / 28;
+  }
+
+  .fredag-overskrift {
+    grid-column: 1 / 2;
+    grid-row: 28 / 29;
+  }
+
+  .fredag-opskrift {
+    grid-column: 1 / 2;
+    grid-row: 29 / 30;
+  }
+
+  .lørdag-overskrift {
+    grid-column: 1 / 2;
+    grid-row: 30 /31;
+  }
+
+  .lørdag-opskrift {
+    grid-column: 1 / 2;
+    grid-row: 31 / 32;
+  }
+
+  .søndag-overskrift {
+    grid-column: 1 / 2;
+    grid-row: 32 / 33;
+  }
+
+  .søndag-opskrift {
+    grid-column: 1 / 2;
+    grid-row: 33 / 34;
+  }
+
+  /************************** BILLEDER *****************/
+
+  .indkøbsvogn {
+    grid-column: 2 / 3;
+    grid-row: 1 / 9;
+  }
+
+  .indkøb {
+    grid-column: 2 / 3;
+    grid-row: 11 / 16;
+  }
+
+  .pasta-med-feta {
+    grid-column: 2 / 3;
+    grid-row: 20 / 22;
+  }
+
+  .koteletter {
+    grid-column: 2 / 3;
+    grid-row: 22 / 24;
+  }
+
+  .banh-mi-1 {
+    grid-column: 2 / 3;
+    grid-row: 24 / 26;
+  }
+
+  .banh-mi-2 {
+    grid-column: 2 / 3;
+    grid-row: 24 / 26;
+  }
+
+  .tærte {
+    grid-column: 2 / 3;
+    grid-row: 26 / 28;
+  }
+
+  .rød-karry {
+    grid-column: 2 / 3;
+    grid-row: 28 / 30;
+  }
+
+  .pastasalat {
+    grid-column: 2 / 3;
+    grid-row: 30 / 32;
+  }
+
+  .pizza {
+    grid-column: 2 / 3;
+    grid-row: 32 / 34;
+  }
+
+  /************** opdelende streger **************/
+
+  .streg1 {
+    grid-column: 1 / 3;
+    grid-row: 20 / 20;
+  }
+
+  .streg2 {
+    grid-column: 1 / 3;
+    grid-row: 22 / 22;
+  }
+
+  .streg3 {
+    grid-column: 1 / 3;
+    grid-row: 24 / 24;
+  }
+
+  .streg4 {
+    grid-column: 1 / 3;
+    grid-row: 26 / 26;
+  }
+
+  .streg5 {
+    grid-column: 1 / 3;
+    grid-row: 28 / 28;
+  }
+
+  .streg6 {
+    grid-column: 1 / 3;
+    grid-row: 30 / 30;
+  }
+
+  .streg7 {
+    grid-column: 1 / 3;
+    grid-row: 32 / 32;
+  }
+
+  .tilbage-til-top {
+    grid-column: 1 / 3;
+    grid-row: 34 / 34;
+  }
+
+  /***************** OPSKRIFTER SIDE ***************/
+
+  .opskrifter-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 40px;
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 20px;
+  }
+
+  /***************** MADPLANER SIDE *****************/
+
+  .madplaner-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 30px;
+    justify-items: center;
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 20px;
+  }
+
+  .se-tidligere {
+    grid-column: 1 / 4;
+    grid-row: 3 / 4;
+  }
+
+  /************* GODE SPARETIPS SIDE ******************/
+
+  .sparetips-grid {
+    display: grid;
+    grid-template-columns: 700px auto;
+    grid-template-rows: repeat(5, auto);
+  }
+
+  /***************** TEKST *****************/
+
+  .indkøb-og-planlægning {
+    grid-column: 1 / 2;
+    grid-row: 1 / 2;
+  }
+
+  .indkøb-og-planlægning-tekst {
+    grid-column: 1 / 2;
+    grid-row: 1 / 2;
+  }
+
+  .madlavning-og-opskrifter {
+    grid-column: 1 / 2;
+    grid-row: 2 / 3;
+  }
+
+  .madlavning-og-opskrifter-tekst {
+    grid-column: 1 / 2;
+    grid-row: 2 / 3;
+  }
+
+  .budget-og-økonomi {
+    grid-column: 1 / 2;
+    grid-row: 3 / 4;
+  }
+
+  .budget-og-økonomi-tekst {
+    grid-column: 1 / 2;
+    grid-row: 3 / 4;
+  }
+
+  .smarte-studievaner {
+    grid-column: 1 / 2;
+    grid-row: 4 / 5;
+  }
+
+  .smarte-studievaner-tekst {
+    grid-column: 1 / 2;
+    grid-row: 4 / 5;
+  }
+
+  .bonus {
+    grid-column: 1 / 2;
+    grid-row: 5 / 6;
+  }
+
+  .bonus-tekst {
+    grid-column: 1 / 2;
+    grid-row: 5 / 6;
+  }
+
+  .første-streg {
+    grid-column: 1 / 3;
+    grid-row: 2 / 2;
+  }
+
+  .anden-streg {
+    grid-column: 1 / 3;
+    grid-row: 3 / 3;
+  }
+
+  .tredje-streg {
+    grid-column: 1 / 3;
+    grid-row: 4 / 4;
+  }
+
+  .fjerde-streg {
+    grid-column: 1 / 3;
+    grid-row: 5 / 5;
+  }
+  /****************** BILLEDER ***************/
+
+  .planlægning {
+    grid-column: 2 / 3;
+    grid-row: 1 / 2;
+  }
+
+  .madlavning {
+    grid-column: 2 / 3;
+    grid-row: 2 / 3;
+  }
+
+  .budget {
+    grid-column: 2 / 3;
+    grid-row: 3 / 4;
+  }
+
+  .studievaner {
+    grid-column: 2 / 3;
+    grid-row: 4 / 5;
+  }
+
+  .bonus-miljø {
+    grid-column: 2 / 3;
+    grid-row: 5 / 6;
+  }
+
+  /******************** OM BROKEBITES SIDE *****************/
+
+  .om-brokebites-grid {
+    display: grid;
+    grid-template-columns: auto auto;
+    grid-template-rows: repeat(4, auto);
+    gap: 40px;
+  }
+
+  .mig {
+    grid-column: 1 / 2;
+    grid-row: 1 / 5;
+  }
+
+  .om-mig {
+    grid-column: 2 / 3;
+    grid-row: 1 / 2;
+  }
+
+  .om-mig-tekst {
+    grid-column: 2 / 3;
+    grid-row: 2 / 3;
+  }
+
+  .brokebites-historie {
+    grid-column: 2 / 3;
+    grid-row: 3 / 4;
+  }
+
+  .brokebites-historie-tekst {
+    grid-column: 2 / 3;
+    grid-row: 4 / 5;
+  }
+
+  /***************** TØM KØLESKABET SIDE *****************/
+
+  .tøm-køleskabet-boks {
+    display: grid;
+    grid-template-columns: auto auto;
+    grid-template-rows: repeat(8, 100px);
+  }
+
+  .søgefelt {
+    grid-column: 1 / 2;
+    grid-row: 1 / 2;
+  }
+
+  .sådan-søger-du {
+    grid-column: 1 / 2;
+    grid-row: 2 / 3;
+  }
+
+  .ingredienser {
+    grid-column: 1 / 2;
+    grid-row: 3 / 4;
+  }
+
+  .ingredienser-tekst {
+    grid-column: 1 / 2;
+    grid-row: 4 / 5;
+  }
+
+  .udelad-ingredienser {
+    grid-column: 1 / 2;
+    grid-row: 5 / 6;
+  }
+
+  .udelad-ingredienser-tekst {
+    grid-column: 1 / 2;
+    grid-row: 6 / 7;
+  }
+
+  .typer-af-retter {
+    grid-column: 1 / 2;
+    grid-row: 7 / 8;
+  }
+
+  .typer-af-retter-tekst {
+    grid-column: 1 / 2;
+    grid-row: 8 / 9;
+  }
+}
+@media (max-width: 840px) {
+  /**************** MOBILVERSION ******************/
+
+  /* ==============================
+   HAMBURGER MENU & RESPONSIVE DESIGN
+   ============================== */
+
+  /* Grundindstillinger til burgerknap */
+  .burger {
+    display: none; /* skjult på desktop */
+    flex-direction: column;
+    justify-content: space-between;
+    width: 28px;
+    height: 22px;
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 0;
+    z-index: 1001;
+  }
+
+  .burger .line {
+    width: 100%;
+    height: 3px;
+    background-color: #333;
+    border-radius: 2px;
+    transition: all 0.3s ease;
+  }
+
+  /* Når menuen er åben – lav “X” ikon */
+  .burger.active .line:nth-child(1) {
+    transform: rotate(45deg) translate(5px, 5px);
+  }
+  .burger.active .line:nth-child(2) {
+    opacity: 0;
+  }
+  .burger.active .line:nth-child(3) {
+    transform: rotate(-45deg) translate(5px, -5px);
+  }
+
+  /************** forside ************/
+
+  .få-gode-sparetips-til-hverdagen-boks {
+    display: grid;
+    grid-template-columns: 1fr; /* kun én kolonne */
+    gap: 16px;
+    align-items: center;
+  }
+
+  .tips,
+  .sparegris {
+    grid-column: 1 / 2; /* alle elementer i samme kolonne */
+    justify-self: center;
+  }
+
+  .sparegris img {
+    width: 100%; /* skalerer billedet til mobilen */
+  }
+
+  section.opskrifter-boks {
+    /* Mobile: two-column, centered list like the screenshot */
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-auto-rows: auto;
+    gap: 28px 18px;
+    max-width: 420px;
+    margin: 20px auto;
+    padding: 10px 12px;
+    justify-items: center;
+    align-items: start;
+  }
+
+  .opskrifter {
+    grid-column: 1 / 4;
+    grid-row: 1 / 2;
+    justify-self: center;
+  }
+
+  .opskrift-liste-træning {
+    /* let these flow in the two-column grid and center their content */
+    grid-column: auto !important;
+    grid-row: auto !important;
+    text-align: center;
+    justify-self: center;
+  }
+
+  .opskrift-liste-vegetarisk {
+    grid-column: auto !important;
+    grid-row: auto !important;
+    text-align: center;
+    justify-self: center;
+  }
+
+  .opskrift-liste-densoedetand {
+    grid-column: auto !important;
+    grid-row: auto !important;
+    text-align: center;
+    justify-self: center;
+  }
+
+  .opskrift-liste-7verdenshjoerner {
+    grid-column: auto !important;
+    grid-row: auto !important;
+    text-align: center;
+    justify-self: center;
+  }
+
+  .opskrift-liste-vegansk {
+    grid-column: auto !important;
+    grid-row: auto !important;
+    text-align: center;
+    justify-self: center;
+  }
+
+  /* Make recipe images circular and consistent on mobile */
+  section.opskrifter-boks img {
+    width: 120px;
+    height: 120px;
+    max-width: 42vw;
+    object-fit: cover;
+    border-radius: 50%;
+    display: block;
+    margin: 0 auto;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.08);
+  }
+
+  /* Ensure item labels/links sit centered under images */
+  section.opskrifter-boks .opskrift-liste-træning,
+  section.opskrifter-boks .opskrift-liste-vegetarisk,
+  section.opskrifter-boks .opskrift-liste-densoedetand,
+  section.opskrifter-boks .opskrift-liste-7verdenshjoerner,
+  section.opskrifter-boks .opskrift-liste-vegansk {
+    text-align: center;
+    margin-top: 6px;
+  }
+
+  /********** opskrifter billeder ************/
+
+  .træning {
+    grid-column: 1 / 2;
+    grid-row: 2 / 3;
+    justify-self: center;
+  }
+
+  .vegetarisk {
+    grid-column: 3 / 4;
+    grid-row: 2 / 3;
+    justify-self: center;
+  }
+
+  /* original recipes layout remains (no forced mobile override) */
+
+  .den-soede-tand {
+    grid-column: 1 / 2;
+    grid-row: 4 / 5;
+    justify-self: center;
+  }
+
+  .syv-verdenshjoerner {
+    grid-column: 3 / 4;
+    grid-row: 4 / 5;
+    justify-self: center;
+  }
+
+  .vegansk {
+    grid-column: 2 / 3;
+    grid-row: 6 / 7;
+    justify-self: center;
+  }
+
+  /* Mobile override: force Om BrokeBites into a single column with image first */
+  .om-brokebites-grid {
+    display: block !important; /* remove grid behavior on narrow screens */
+    padding: 12px 14px;
+    box-sizing: border-box;
+    gap: 12px !important;
+  }
+
+  .om-brokebites-grid .mig,
+  .om-brokebites-grid img.mig {
+    display: block !important;
+    width: 100% !important;
+    max-width: 520px !important;
+    margin: 0 auto 14px auto !important; /* center image and push text below */
+    grid-column: auto !important;
+    grid-row: auto !important;
+    border: solid; /* kantlinje */
+    border-color: #efecdc;
+    border-width: 5px;
+    border-radius: 0%;
+    height: auto !important;
+  }
+
+  .om-brokebites-grid .om-mig,
+  .om-brokebites-grid .brokebites-historie,
+  .om-brokebites-grid .om-mig-tekst,
+  .om-brokebites-grid .brokebites-historie-tekst {
+    display: block !important;
+    width: 100% !important;
+    max-width: 520px !important;
+    margin: 6px auto 18px auto !important;
+    text-align: left !important;
+    grid-column: auto !important;
+    grid-row: auto !important;
+  }
+
+  /******************* madplan for uge 40 på forsiden *****************/
+
+  section.madplan-for-uge-40-bokse {
+    display: grid;
+    grid-template-columns: repeat(8, auto);
+    grid-template-rows: repeat(7, auto);
+  }
+
+  /**************** madplan billeder på forsiden **************/
+
+  .madplan-mandag {
+    grid-column: 1 / 2;
+    grid-row: 2 / 3;
+  }
+
+  .madplan-tirsdag {
+    grid-column: 3 / 4;
+    grid-row: 2 / 3;
+  }
+
+  .madplan-onsdag {
+    grid-column: 5 / 6;
+    grid-row: 2 / 3;
+  }
+
+  .madplan-torsdag {
+    grid-column: 7 / 8;
+    grid-row: 2 / 3;
+  }
+
+  .madplan-fredag {
+    grid-column: 2 / 3;
+    grid-row: 4 / 5;
+  }
+
+  .madplan-lørdag {
+    grid-column: 4 / 5;
+    grid-row: 4 / 5;
+  }
+
+  .madplan-søndag {
+    grid-column: 6 / 7;
+    grid-row: 4 / 5;
+  }
+
+  /**************** ugedage tekst over billeder ***************/
+
+  .mandag {
+    grid-column: 1 / 2;
+    grid-row: 1 / 2;
+  }
+
+  .tirsdag {
+    grid-column: 3 / 4;
+    grid-row: 1 / 2;
+  }
+
+  .onsdag {
+    grid-column: 5 / 6;
+    grid-row: 1 / 2;
+  }
+
+  .torsdag {
+    grid-column: 7 / 8;
+    grid-row: 1 / 2;
+  }
+
+  .fredag {
+    grid-column: 2 / 3;
+    grid-row: 3 / 4;
+  }
+
+  .lørdag {
+    grid-column: 4 / 5;
+    grid-row: 3 / 4;
+  }
+
+  .søndag {
+    grid-column: 6 / 7;
+    grid-row: 3 / 4;
+  }
+
+  /********************* beskrivelse af ret under billeder **************/
+
+  .pasta-med-feta-forside {
+    grid-column: 1 / 2;
+    grid-row: 3 / 4;
+  }
+
+  .koteletter-i-fad-forside {
+    grid-column: 3 / 4;
+    grid-row: 3 / 4;
+  }
+
+  .pork-banh-mi-forside {
+    grid-column: 5 / 6;
+    grid-row: 3 / 4;
+  }
+
+  .tærte-med-tun-forside {
+    grid-column: 7 / 8;
+    grid-row: 3 / 4;
+  }
+
+  .rød-karry-forside {
+    grid-column: 2 / 3;
+    grid-row: 5 / 6;
+  }
+
+  .pastasalat-forside {
+    grid-column: 4 / 5;
+    grid-row: 5 / 6;
+  }
+
+  .pizza-forside {
+    grid-column: 6 / 7;
+    grid-row: 5 / 6;
+  }
+
+  /************** SE MADPLAN KNAP **************/
+
+  .knap {
+    grid-column: 3 / 6;
+    grid-row: 6 / 7;
+  }
+
+  /***************** se madplan grid side ***************/
+
+  .se-madplan-grid {
+    display: grid;
+    grid-template-columns: auto auto;
+    grid-template-rows: repeat(33, auto);
+  }
+
+  /***************** se madplan side tekst *****************/
+
+  .se-madplan-h1 {
+    grid-column: 1 / 2;
+    grid-row: 1 / 2;
+  }
+
+  .se-madplan-h2 {
+    grid-column: 1 / 2;
+    grid-row: 2 / 3;
+  }
+
+  .se-madplan-h3 {
+    grid-column: 1 / 2;
+    grid-row: 3 / 4;
+  }
+
+  .menu-mandag {
+    grid-column: 1 / 2;
+    grid-row: 4 / 5;
+  }
+
+  .menu-tirsdag {
+    grid-column: 1 / 2;
+    grid-row: 5 / 6;
+  }
+
+  .menu-onsdag {
+    grid-column: 1 / 2;
+    grid-row: 6 / 7;
+  }
+
+  .menu-torsdag {
+    grid-column: 1 / 2;
+    grid-row: 7 / 8;
+  }
+
+  .menu-fredag {
+    grid-column: 1 / 2;
+    grid-row: 8 / 9;
+  }
+
+  .menu-lørdag {
+    grid-column: 1 / 2;
+    grid-row: 9 / 10;
+  }
+
+  .menu-søndag {
+    grid-column: 1 / 2;
+    grid-row: 10 / 11;
+  }
+
+  .indkøbsliste {
+    grid-column: 1 / 2;
+    grid-row: 11 / 12;
+  }
+
+  .netto-tilbud {
+    grid-column: 1 / 2;
+    grid-row: 12 / 13;
+  }
+
+  .netto-tilbud-liste {
+    grid-column: 1 / 2;
+    grid-row: 13 / 14;
+  }
+
+  .rema1000-tilbud {
+    grid-column: 1 / 2;
+    grid-row: 14 / 15;
+  }
+
+  .rema1000-tilbud-liste {
+    grid-column: 1 / 2;
+    grid-row: 15 / 16;
+  }
+
+  .ikke-på-tilbud {
+    grid-column: 1 / 2;
+    grid-row: 16 / 17;
+  }
+
+  .ikke-på-tilbud-liste {
+    grid-column: 1 / 2;
+    grid-row: 17 / 18;
+  }
+
+  .du-skal-selv-have {
+    grid-column: 1 / 2;
+    grid-row: 18 / 19;
+  }
+
+  .du-skal-selv-have-liste {
+    grid-column: 1 / 2;
+    grid-row: 19 / 20;
+  }
+
+  .mandag-overskrift {
+    grid-column: 1 / 2;
+    grid-row: 20 / 21;
+  }
+
+  .mandag-opskrift {
+    grid-column: 1 / 2;
+    grid-row: 21 / 22;
+  }
+
+  .tirsdag-overskrift {
+    grid-column: 1 / 2;
+    grid-row: 22 / 23;
+  }
+
+  .tirsdag-opskrift {
+    grid-column: 1 / 2;
+    grid-row: 23 / 24;
+  }
+
+  .onsdag-overskrift {
+    grid-column: 1 / 2;
+    grid-row: 24 / 25;
+  }
+
+  .onsdag-opskrift {
+    grid-column: 1 / 2;
+    grid-row: 25 / 26;
+  }
+
+  .torsdag-overskrift {
+    grid-column: 1 / 2;
+    grid-row: 26 / 27;
+  }
+
+  .torsdag-opskrift {
+    grid-column: 1 / 2;
+    grid-row: 27 / 28;
+  }
+
+  .fredag-overskrift {
+    grid-column: 1 / 2;
+    grid-row: 28 / 29;
+  }
+
+  .fredag-opskrift {
+    grid-column: 1 / 2;
+    grid-row: 29 / 30;
+  }
+
+  .lørdag-overskrift {
+    grid-column: 1 / 2;
+    grid-row: 30 /31;
+  }
+
+  .lørdag-opskrift {
+    grid-column: 1 / 2;
+    grid-row: 31 / 32;
+  }
+
+  .søndag-overskrift {
+    grid-column: 1 / 2;
+    grid-row: 32 / 33;
+  }
+
+  .søndag-opskrift {
+    grid-column: 1 / 2;
+    grid-row: 33 / 34;
+  }
+
+  /************************** BILLEDER *****************/
+
+  .indkøbsvogn {
+    grid-column: 2 / 3;
+    grid-row: 1 / 9;
+  }
+
+  .indkøb {
+    grid-column: 2 / 3;
+    grid-row: 11 / 16;
+  }
+
+  .pasta-med-feta {
+    grid-column: 2 / 3;
+    grid-row: 20 / 22;
+  }
+
+  .koteletter {
+    grid-column: 2 / 3;
+    grid-row: 22 / 24;
+  }
+
+  .banh-mi-1 {
+    grid-column: 2 / 3;
+    grid-row: 24 / 26;
+  }
+
+  .banh-mi-2 {
+    grid-column: 2 / 3;
+    grid-row: 24 / 26;
+  }
+
+  .tærte {
+    grid-column: 2 / 3;
+    grid-row: 26 / 28;
+  }
+
+  .rød-karry {
+    grid-column: 2 / 3;
+    grid-row: 28 / 30;
+  }
+
+  .pastasalat {
+    grid-column: 2 / 3;
+    grid-row: 30 / 32;
+  }
+
+  .pizza {
+    grid-column: 2 / 3;
+    grid-row: 32 / 34;
+  }
+
+  /************** opdelende streger **************/
+
+  .streg1 {
+    grid-column: 1 / 3;
+    grid-row: 20 / 20;
+  }
+
+  .streg2 {
+    grid-column: 1 / 3;
+    grid-row: 22 / 22;
+  }
+
+  .streg3 {
+    grid-column: 1 / 3;
+    grid-row: 24 / 24;
+  }
+
+  .streg4 {
+    grid-column: 1 / 3;
+    grid-row: 26 / 26;
+  }
+
+  .streg5 {
+    grid-column: 1 / 3;
+    grid-row: 28 / 28;
+  }
+
+  .streg6 {
+    grid-column: 1 / 3;
+    grid-row: 30 / 30;
+  }
+
+  .streg7 {
+    grid-column: 1 / 3;
+    grid-row: 32 / 32;
+  }
+
+  .tilbage-til-top {
+    grid-column: 1 / 3;
+    grid-row: 34 / 34;
+  }
+
+  /***************** OPSKRIFTER SIDE ***************/
+
+  .opskrifter-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 40px;
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 20px;
+  }
+
+  /***************** MADPLANER SIDE *****************/
+
+  .madplaner-grid {
+    display: grid;
+    grid-template-columns: auto auto; /* 2 kolonner på mobil */
+    gap: 20px;
+    max-width: 500px;
+    margin: 20px auto;
+    padding: 10px;
+  }
+
+  .madplan-billeder {
+    position: relative;
+    overflow: hidden;
+    border: 4px solid #f1e0c9;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    cursor: pointer;
+    width: auto;
+    height: 320px;
+    object-fit: cover;
+  }
+
+  .madplan-billeder img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    transition: transform 0.4s ease;
+    object-fit: cover;
+  }
+
+  /* Zoom-effekt ved hover */
+  .madplan-billeder:hover img {
+    transform: scale(1.05);
+  }
+  .se-tidligere {
+    grid-column: 1 / 3; /* Sørg for at knappen står under alle billeder */
+    justify-self: center;
+  }
+
+  /************* GODE SPARETIPS SIDE ******************/
+
+  .sparetips-grid {
+    display: grid;
+    grid-template-columns: auto;
+    grid-template-rows: repeat(19, auto);
+  }
+
+  /***************** TEKST *****************/
+
+  .indkøb-og-planlægning {
+    grid-column: 1 / 2;
+    grid-row: 2 / 3;
+    justify-self: center;
+  }
+
+  .indkøb-og-planlægning-tekst {
+    grid-column: 1 / 2;
+    grid-row: 2 / 4;
+     justify-self: center;
+  }
+
+  .madlavning-og-opskrifter {
+    grid-column: 1 / 2;
+    grid-row: 6 / 7;
+  }
+
+  .madlavning-og-opskrifter-tekst {
+    grid-column: 1 / 2;
+    grid-row: 7 / 8;
+  }
+
+  .budget-og-økonomi {
+    grid-column: 1 / 2;
+    grid-row: 10 / 11;
+  }
+
+  .budget-og-økonomi-tekst {
+    grid-column: 1 / 2;
+    grid-row: 11 / 12;
+  }
+
+  .smarte-studievaner {
+    grid-column: 1 / 2;
+    grid-row: 14 / 15;
+  }
+
+  .smarte-studievaner-tekst {
+    grid-column: 1 / 2;
+    grid-row: 15 / 16;
+  }
+
+  .bonus {
+    grid-column: 1 / 2;
+    grid-row: 18 / 19;
+  }
+
+  .bonus-tekst {
+    grid-column: 1 / 2;
+    grid-row: 19 / 20;
+  }
+
+  .første-streg {
+    grid-column: 1 / 2;
+    grid-row: 4 / 5;
+    width: 100%;
+    justify-self: center;
+  }
+
+  .anden-streg {
+    grid-column: 1 / 2;
+    grid-row: 8 / 9;
+    width: 100%;
+    justify-self: center;
+  }
+
+  .tredje-streg {
+    grid-column: 1 / 2;
+    grid-row: 12 / 13;
+    width: 100%;
+    justify-self: center;
+  }
+
+  .fjerde-streg {
+    grid-column: 1 / 2;
+    grid-row: 16 / 17;
+    width: 100%;
+    justify-self: center;
+  }
+  /****************** BILLEDER ***************/
+
+  .planlægning {
+    grid-column: 1 / 2;
+    grid-row: 1 / 2;
+    justify-self: center;
+    margin-top: 0%;
+  }
+
+  .madlavning {
+    grid-column: 1 / 2;
+    grid-row: 5 / 6;
+    justify-self: center;
+  }
+
+  .budget {
+    grid-column: 1 / 2;
+    grid-row: 9 / 10;
+    justify-self: center;
+  }
+
+  .studievaner {
+    grid-column: 1 / 2;
+    grid-row: 13 / 14;
+    justify-self: center;
+  }
+
+  .bonus-miljø {
+    grid-column: 1 / 2;
+    grid-row: 17 / 18;
+    justify-self: center;
+  }
+
+  /***************** TØM KØLESKABET SIDE *****************/
+
+  .tøm-køleskabet-boks {
+    display: grid;
+    grid-template-columns: auto auto;
+    grid-template-rows: repeat(8, 100px);
+  }
+
+  .søgefelt {
+    grid-column: 1 / 2;
+    grid-row: 1 / 2;
+  }
+
+  .sådan-søger-du {
+    grid-column: 1 / 2;
+    grid-row: 2 / 3;
+  }
+
+  .ingredienser {
+    grid-column: 1 / 2;
+    grid-row: 3 / 4;
+  }
+
+  .ingredienser-tekst {
+    grid-column: 1 / 2;
+    grid-row: 4 / 5;
+  }
+
+  .udelad-ingredienser {
+    grid-column: 1 / 2;
+    grid-row: 5 / 6;
+  }
+
+  .udelad-ingredienser-tekst {
+    grid-column: 1 / 2;
+    grid-row: 6 / 7;
+  }
+
+  .typer-af-retter {
+    grid-column: 1 / 2;
+    grid-row: 7 / 8;
+  }
+
+  .typer-af-retter-tekst {
+    grid-column: 1 / 2;
+    grid-row: 8 / 9;
+  }
+
+  /* (recipes mobile override removed to restore original layout) */
+
+  /* Revert header to original stacked layout on mobile: logo centered, burger top-left */
+  header {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    justify-content: left !important;
+    padding: 20px 0 !important;
+    position: relative !important;
+  }
+
+  header .navbar {
+    position: relative !important;
+    width: auto !important;
+  }
+
+  /* Burger: visible top-left, no background */
+  header .burger {
+    display: block !important;
+    position: absolute !important;
+    top: 35px !important;
+    left: 20px !important;
+    width: 36px !important;
+    height: 36px !important;
+    padding: 6px !important;
+    background: transparent !important;
+    box-shadow: none !important;
+    border: none !important;
+    z-index: 10011 !important;
+    cursor: pointer !important;
+  }
+
+  header .burger .line {
+    display: block !important;
+    width: 28px !important;
+    height: 3px !important;
+    background-color: #111 !important;
+    margin: 4px 0 !important;
+    border-radius: 3px !important;
+  }
+
+  .sociale-ikoner {
+    position: absolute !important;
+    right: 12px !important;
+    top: 35px !important; /* nudged slightly down */
+    margin-right: 15px;
+    transform: none !important;
+    z-index: 10005 !important;
+  }
+
+  /* centrer logo */
+  header a > img.logo {
+    margin: 0 auto !important;
+    position: relative !important;
+    z-index: 10010 !important;
+  }
+
+  /* Ensure mobile menu and links are above any overlays and accept pointer events */
+
+  header .navbar.active,
+  header .navbar.active ul,
+  header .navbar.active ul a {
+    z-index: 9999 !important;
+    pointer-events: auto !important;
+  }
+}
