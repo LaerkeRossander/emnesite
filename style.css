@@ -29,11 +29,11 @@ header {
   justify-content: left;
   padding: 20px 0;
   box-shadow: 5px 10px 10px rgba(76, 75, 75, 0.1);
-  background-image: url(/images/papir-baggrund.webp);
+  background-image: url(images/papir-baggrund.webp);
 }
 
 .logo {
-  max-width: 150px;
+  max-width: 200px;
   height: auto;
   box-shadow: 5px 10px 10px rgba(76, 75, 75, 0.1);
 }
