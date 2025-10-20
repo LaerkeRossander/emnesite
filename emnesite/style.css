@@ -1,0 +1,2157 @@
+/*************** Reset *********************/
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+p {
+  white-space: pre-line;
+}
+
+img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+/*****************menu***********/
+header {
+  position: relative;
+  top: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: left;
+  padding: 20px 0;
+  box-shadow: 5px 10px 10px rgba(76, 75, 75, 0.1);
+  background-image: url(/images/papir-baggrund.webp);
+}
+
+.logo {
+  max-width: 150px;
+  height: auto;
+  box-shadow: 5px 10px 10px rgba(76, 75, 75, 0.1);
+}
+
+hr {
+  width: min(95%, 1400px); /* gør stregen kortere end hele bredden */
+  border: none;
+  border-top: 1px solid #000; /* farve + tykkelse */
+  margin: 20px 0; /* afstand op/ned */
+}
+
+.sociale-ikoner {
+  position: absolute;
+  top: 30px;
+  right: 50px;
+  display: flex;
+  gap: 10px;
+}
+
+.sociale-ikoner img {
+  width: 32px;
+  height: auto;
+}
+/***************** menu *************/
+
+.navbar ul {
+  list-style: none;
+  display: flex;
+  gap: 2px;
+  padding: 0;
+  margin: 15px 0 0 0;
+}
+.navbar {
+  position: relative; /* make burger absolute positioning relative to nav */
+}
+.navbar li {
+  position: relative; /* gør det muligt at placere streger */
+  padding: 0 50px;
+}
+
+/* Lodret sort streg (separator) */
+.navbar li:not(:last-child)::after {
+  content: "";
+  position: absolute;
+  right: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 1px; /* tykkelse på stregen */
+  height: 25px; /* højde på stregen */
+  background-color: #000; /* farve på stregen */
+}
+
+.navbar a {
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+  font-family: "Inria Serif", serif;
+  font-weight: 600;
+  font-style: normal;
+}
+
+.menu {
+  display: flex;
+  list-style: none;
+  margin-left: 20px;
+  padding: 0;
+}
+
+.menu li {
+  margin-right: 20px;
+}
+
+.menu li:last-child {
+  margin-right: 0;
+}
+
+.menu a {
+  display: block;
+  padding: 10px;
+  color: black;
+  font-size: 1rem;
+  text-decoration: none;
+  transition: color 0.3s;
+  text-align: end;
+  cursor: pointer;
+  font-family: "Inria Serif", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.navbar a:hover {
+  color: #870000;
+}
+.burger {
+  width: 30px;
+  height: 20px;
+  cursor: pointer;
+}
+
+.burger .line {
+  display: block;
+  width: 100%;
+  height: 2px;
+  background-color: #333333;
+  margin-bottom: 5px;
+  transition: 0.2s linear;
+  margin-left: 20px;
+}
+
+.burger {
+  display: none;
+}
+
+main {
+  padding: 10px;
+  background-color: rgb(255, 255, 255);
+}
+
+/*******************forside**************/
+
+.velkommen-til-brokebites-boks {
+  background-color: #efecdc; /* farve på boksen */
+  border: none; /* kantlinje */
+  padding: 20px; /* luft inde i boksen */
+  width: min(95%, 1400px); /* bredde */
+  height: auto; /* højde */
+  margin: 20px auto; /* centrér på siden */
+  text-align: center;
+}
+
+.forside-overskrift {
+  text-align: center;
+  margin-top: 10px;
+  font-size: 2.3rem;
+  padding-bottom: 20px;
+  letter-spacing: 5px;
+  font-family: "Inria Serif", serif;
+  font-weight: 700;
+  font-style: normal;
+}
+
+.er-du-træt-af-havregryn {
+  text-align: center;
+  padding: 10px;
+  line-height: 100%;
+  font-size: 1.3rem;
+  font-family: "Inria Serif", serif;
+  font-weight: 300;
+  font-style: normal;
+  margin-bottom: 20px;
+}
+
+.få-gode-sparetips-til-hverdagen-boks {
+  border: none; /* kantlinje */
+  padding: 20px; /* luft inde i boksen */
+  width: min(95%, 1400px); /* bredde */
+  height: auto; /* højde */
+  margin: 20px auto; /* centrér på siden */
+  margin-top: 30px;
+  font-family: "Inria Serif", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.tips a {
+  color: inherit; /* arver farven fra <h2> */
+  text-decoration: none; /* fjerner understregning */
+}
+
+.tips a:hover {
+  text-decoration: underline; /* evt. understregning ved hover */
+}
+
+.sparegris {
+  width: 300px;
+  height: auto;
+  border-width: 10px;
+  border: solid;
+  border-color: #efecdc;
+}
+
+.opskrifter-boks {
+  background-color: #efecdc; /* farve på boksen */
+  border: solid; /* kantlinje */
+  border-color: #2a532b;
+  border-width: 5px;
+  padding: 20px; /* luft inde i boksen */
+  width: min(95%, 1400px); /* bredde */
+  height: auto; /* højde */
+  margin: 20px auto; /* centrér på siden */
+  text-align: center;
+  margin-top: 70px;
+}
+
+.opskrifter {
+  text-decoration: none;
+  font-size: 2.5rem;
+  font-family: "Inria Serif", serif;
+  font-weight: 700;
+  font-style: normal;
+  letter-spacing: 4px;
+}
+
+.opskrift-liste-træning {
+  text-decoration: underline;
+  color: #870000;
+  font-size: 1.8rem;
+  margin-top: 20px;
+  font-family: "Quicksand", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  cursor: pointer;
+}
+
+.opskrift-liste-vegetarisk {
+  text-decoration: underline;
+  color: #870000;
+  font-size: 1.8rem;
+  margin-top: 20px;
+  font-family: "Quicksand", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  cursor: pointer;
+}
+
+.opskrift-liste-densoedetand {
+  text-decoration: underline;
+  color: #870000;
+  font-size: 1.8rem;
+  margin-top: 20px;
+  font-family: "Quicksand", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  cursor: pointer;
+}
+
+.opskrift-liste-7verdenshjoerner {
+  text-decoration: underline;
+  color: #870000;
+  font-size: 1.8rem;
+  margin-top: 20px;
+  font-family: "Quicksand", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  cursor: pointer;
+}
+
+.opskrift-liste-vegansk {
+  text-decoration: underline;
+  color: #870000;
+  font-size: 1.8rem;
+  margin-top: 20px;
+  font-family: "Quicksand", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  cursor: pointer;
+}
+
+/********** opskrifter billeder ************/
+
+.træning {
+  width: 200px;
+  height: auto;
+  border-radius: 50%;
+  margin-top: 30px;
+  cursor: pointer;
+}
+
+.vegetarisk {
+  width: 200px;
+  height: auto;
+  border-radius: 50%;
+  margin-top: 30px;
+  cursor: pointer;
+}
+
+.den-soede-tand {
+  width: 200px;
+  height: auto;
+  border-radius: 50%;
+  margin-top: 30px;
+  cursor: pointer;
+}
+
+.syv-verdenshjoerner {
+  width: 200px;
+  height: auto;
+  border-radius: 50%;
+  margin-top: 30px;
+  cursor: pointer;
+}
+
+.vegansk {
+  width: 200px;
+  height: auto;
+  border-radius: 50%;
+  margin-top: 30px;
+  cursor: pointer;
+}
+
+.madplan-for-uge-40-grøn-kasse {
+  background-color: #2a532b; /* farve på boksen */
+  border: solid; /* kantlinje */
+  border-color: #efecdc;
+  border-width: 5px;
+  padding: 20px; /* luft inde i boksen */
+  width: min(95%, 1400px); /* bredde */
+  height: auto; /* højde */
+  margin: 20px auto; /* centrér på siden */
+  text-align: center;
+  margin-top: 70px;
+}
+
+.madplan-for-uge-40 {
+  font-size: 2.2rem;
+  color: white;
+  letter-spacing: 6px;
+  font-weight: 100;
+  font-family: "Inria Serif", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.her-finder-du-ugens-madplan {
+  font-weight: 100;
+  margin: 40px;
+  text-align: center;
+  font-family: "Inria Serif", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.madplan-for-uge-40-bokse {
+  padding: 20px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 20px;
+  align-items: start;
+}
+
+/**************** madplan billeder på forsiden **************/
+
+.madplan-mandag {
+  width: 100%;
+  height: auto;
+  justify-self: center;
+  border-width: 10px;
+  border: solid;
+  border-color: #efecdc;
+  cursor: pointer;
+}
+
+.madplan-tirsdag {
+  width: 100%;
+  height: auto;
+  justify-self: center;
+  border-width: 10px;
+  border: solid;
+  border-color: #efecdc;
+  cursor: pointer;
+}
+
+.madplan-onsdag {
+  width: 100%;
+  height: auto;
+  justify-self: center;
+  border-width: 10px;
+  border: solid;
+  border-color: #efecdc;
+  cursor: pointer;
+}
+
+.madplan-torsdag {
+  width: 100%;
+  height: auto;
+  justify-self: center;
+  border-width: 10px;
+  border: solid;
+  border-color: #efecdc;
+  cursor: pointer;
+}
+
+.madplan-fredag {
+  width: 100%;
+  height: auto;
+  border-width: 10px;
+  border: solid;
+  border-color: #efecdc;
+  cursor: pointer;
+}
+
+.madplan-lørdag {
+  width: 80%;
+  height: auto;
+  justify-self: center;
+  border-width: 10px;
+  border: solid;
+  border-color: #efecdc;
+  cursor: pointer;
+}
+
+.madplan-søndag {
+  width: 100%;
+  height: auto;
+  justify-self: center;
+  border-width: 10px;
+  border: solid;
+  border-color: #efecdc;
+  cursor: pointer;
+}
+
+/**************** ugedage tekst over billeder ***************/
+
+.mandag {
+  justify-self: center;
+  margin-bottom: 10px;
+  font-family: "Inria Serif", serif;
+  font-weight: 700;
+  font-style: normal;
+  letter-spacing: 3px;
+}
+
+.tirsdag {
+  justify-self: center;
+  margin-bottom: 10px;
+  font-family: "Inria Serif", serif;
+  font-weight: 700;
+  font-style: normal;
+  letter-spacing: 3px;
+}
+
+.onsdag {
+  justify-self: center;
+  margin-bottom: 10px;
+  font-family: "Inria Serif", serif;
+  font-weight: 700;
+  font-style: normal;
+  letter-spacing: 3px;
+}
+
+.torsdag {
+  justify-self: center;
+  margin-bottom: 10px;
+  font-family: "Inria Serif", serif;
+  font-weight: 700;
+  font-style: normal;
+  letter-spacing: 3px;
+}
+
+.fredag {
+  justify-self: center;
+  margin-bottom: 10px;
+  margin-top: 100px;
+  font-family: "Inria Serif", serif;
+  font-weight: 700;
+  font-style: normal;
+  letter-spacing: 3px;
+}
+
+.lørdag {
+  justify-self: center;
+  margin-bottom: 10px;
+  margin-top: 100px;
+  font-family: "Inria Serif", serif;
+  font-weight: 700;
+  font-style: normal;
+  letter-spacing: 3px;
+}
+
+.søndag {
+  justify-self: center;
+  margin-bottom: 10px;
+  margin-top: 100px;
+  font-family: "Inria Serif", serif;
+  font-weight: 700;
+  font-style: normal;
+  letter-spacing: 3px;
+}
+
+/********************* beskrivelse af ret under billeder **************/
+
+.pasta-med-feta-forside {
+  justify-self: center;
+  color: #870000;
+  text-decoration: underline;
+  text-align: center;
+  margin-top: 10px;
+  font-family: "Quicksand", sans-serif;
+  font-weight: 300;
+  font-style: normal;
+  cursor: pointer;
+}
+
+.koteletter-i-fad-forside {
+  justify-self: center;
+  color: #870000;
+  text-decoration: underline;
+  text-align: center;
+  margin-top: 10px;
+  font-family: "Quicksand", sans-serif;
+  font-weight: 300;
+  font-style: normal;
+  cursor: pointer;
+}
+
+.pork-banh-mi-forside {
+  justify-self: center;
+  color: #870000;
+  text-decoration: underline;
+  text-align: center;
+  margin-top: 10px;
+  font-family: "Quicksand", sans-serif;
+  font-weight: 300;
+  font-style: normal;
+  cursor: pointer;
+}
+
+.tærte-med-tun-forside {
+  justify-self: center;
+  color: #870000;
+  text-decoration: underline;
+  text-align: center;
+  margin-top: 10px;
+  font-family: "Quicksand", sans-serif;
+  font-weight: 300;
+  font-style: normal;
+  cursor: pointer;
+}
+
+.rød-karry-forside {
+  justify-self: center;
+  color: #870000;
+  text-decoration: underline;
+  text-align: center;
+  margin-top: 10px;
+  font-family: "Quicksand", sans-serif;
+  font-weight: 300;
+  font-style: normal;
+  cursor: pointer;
+}
+
+.pastasalat-forside {
+  justify-self: center;
+  color: #870000;
+  text-decoration: underline;
+  text-align: center;
+  margin-top: 10px;
+  font-family: "Quicksand", sans-serif;
+  font-weight: 300;
+  font-style: normal;
+  cursor: pointer;
+}
+.pizza-forside {
+  justify-self: center;
+  color: #870000;
+  text-decoration: underline;
+  text-align: center;
+  margin-top: 10px;
+  font-family: "Quicksand", sans-serif;
+  font-weight: 300;
+  font-style: normal;
+  cursor: pointer;
+}
+
+/************** SE MADPLAN KNAP **************/
+
+.knap {
+  background-color: #fffed0; /* farve på boksen */
+  border: solid; /* kantlinje */
+  border-color: #2a532b;
+  border-width: 2px;
+  padding: 16px; /* luft inde i boksen */
+  width: min(95%, 400px); /* bredde */
+  height: auto; /* højde */
+  margin: 20px auto; /* centrér på siden */
+  text-align: center;
+  margin-top: 40px;
+  text-decoration: none;
+  font-size: 1.8rem;
+  letter-spacing: 3px;
+  color: #2a532b;
+  font-family: "Inria Serif", serif;
+  font-weight: 700;
+  font-style: normal;
+
+  background-image: url("/images/sort_pil.webp");
+  background-repeat: no-repeat;
+  background-position: right 20px center; /* placering */
+  background-size: 30px;
+  padding-right: 30px; /* plads til pilen */
+}
+
+.se-madplan-grid {
+  padding: 100px;
+}
+
+/***************** se madplan side tekst *****************/
+
+.se-madplan-h1 {
+  font-family: "Inria Serif", serif;
+  font-weight: 700;
+  font-style: normal;
+}
+
+.se-madplan-h2 {
+  font-family: "Inria Serif", serif;
+  font-weight: 400;
+  font-style: normal;
+  margin-top: 20px;
+}
+
+.se-madplan-h3 {
+  font-family: "Inria Serif", serif;
+  font-weight: 700;
+  font-style: normal;
+  margin-top: 40px;
+  margin-bottom: 20px;
+  font-size: 1.5rem;
+}
+
+.menu-mandag {
+  font-family: "Quicksand", sans-serif;
+  font-weight: 300;
+  font-style: normal;
+  color: #870000;
+  text-decoration: underline;
+  line-height: 30px;
+  font-size: 1.2rem;
+}
+
+.menu-tirsdag {
+  font-family: "Quicksand", sans-serif;
+  font-weight: 300;
+  font-style: normal;
+  color: #870000;
+  text-decoration: underline;
+  line-height: 30px;
+  font-size: 1.2rem;
+}
+
+.menu-onsdag {
+  font-family: "Quicksand", sans-serif;
+  font-weight: 300;
+  font-style: normal;
+  color: #870000;
+  text-decoration: underline;
+  line-height: 30px;
+  font-size: 1.2rem;
+}
+
+.menu-torsdag {
+  font-family: "Quicksand", sans-serif;
+  font-weight: 300;
+  font-style: normal;
+  color: #870000;
+  text-decoration: underline;
+  line-height: 30px;
+  font-size: 1.2rem;
+}
+
+.menu-fredag {
+  font-family: "Quicksand", sans-serif;
+  font-weight: 300;
+  font-style: normal;
+  color: #870000;
+  text-decoration: underline;
+  line-height: 30px;
+  font-size: 1.2rem;
+}
+
+.menu-lørdag {
+  font-family: "Quicksand", sans-serif;
+  font-weight: 300;
+  font-style: normal;
+  color: #870000;
+  text-decoration: underline;
+  line-height: 30px;
+  font-size: 1.2rem;
+}
+
+.menu-søndag {
+  font-family: "Quicksand", sans-serif;
+  font-weight: 300;
+  font-style: normal;
+  color: #870000;
+  text-decoration: underline;
+  line-height: 30px;
+  font-size: 1.2rem;
+}
+
+.indkøbsliste {
+  font-family: "Inria Serif", serif;
+  font-weight: 700;
+  font-size: 1.5rem;
+  font-style: normal;
+  margin-top: 100px;
+}
+
+.netto-tilbud {
+  font-family: "Inria Serif", serif;
+  font-weight: 700;
+  font-style: normal;
+  margin-top: 50px;
+}
+
+.netto-tilbud-liste {
+  font-family: "Inria Serif", serif;
+  font-weight: 400;
+  font-style: normal;
+  line-height: 30px;
+}
+
+.rema1000-tilbud {
+  font-family: "Inria Serif", serif;
+  font-weight: 700;
+  font-style: normal;
+  margin-top: 50px;
+}
+
+.rema1000-tilbud-liste {
+  font-family: "Inria Serif", serif;
+  font-weight: 400;
+  font-style: normal;
+  line-height: 30px;
+}
+
+.ikke-på-tilbud {
+  font-family: "Inria Serif", serif;
+  font-weight: 700;
+  font-style: normal;
+  margin-top: 50px;
+}
+
+.ikke-på-tilbud-liste {
+  font-family: "Inria Serif", serif;
+  font-weight: 400;
+  font-style: normal;
+  line-height: 30px;
+}
+
+.du-skal-selv-have {
+  font-family: "Inria Serif", serif;
+  font-weight: 700;
+  font-style: normal;
+  margin-top: 50px;
+}
+
+.du-skal-selv-have-liste {
+  font-family: "Inria Serif", serif;
+  font-weight: 400;
+  font-style: normal;
+  line-height: 30px;
+}
+
+.mandag-overskrift {
+  font-family: "Inria Serif", serif;
+  font-weight: 700;
+  font-style: normal;
+  margin-top: 100px;
+}
+
+.mandag-opskrift {
+  font-family: "Inria Serif", serif;
+  font-weight: 400;
+  font-style: normal;
+  line-height: 30px;
+  margin-right: 100px;
+}
+
+.tirsdag-overskrift {
+  font-family: "Inria Serif", serif;
+  font-weight: 700;
+  font-style: normal;
+  margin-top: 100px;
+}
+
+.tirsdag-opskrift {
+  font-family: "Inria Serif", serif;
+  font-weight: 400;
+  font-style: normal;
+  line-height: 30px;
+  margin-right: 100px;
+}
+
+.onsdag-overskrift {
+  font-family: "Inria Serif", serif;
+  font-weight: 700;
+  font-style: normal;
+  margin-top: 100px;
+}
+
+.onsdag-opskrift {
+  font-family: "Inria Serif", serif;
+  font-weight: 400;
+  font-style: normal;
+  line-height: 30px;
+  margin-right: 100px;
+}
+
+.torsdag-overskrift {
+  font-family: "Inria Serif", serif;
+  font-weight: 700;
+  font-style: normal;
+  margin-top: 100px;
+}
+
+.torsdag-opskrift {
+  font-family: "Inria Serif", serif;
+  font-weight: 400;
+  font-style: normal;
+  line-height: 30px;
+  margin-right: 100px;
+}
+
+.fredag-overskrift {
+  font-family: "Inria Serif", serif;
+  font-weight: 700;
+  font-style: normal;
+  margin-top: 100px;
+}
+
+.fredag-opskrift {
+  font-family: "Inria Serif", serif;
+  font-weight: 400;
+  font-style: normal;
+  line-height: 30px;
+  margin-right: 100px;
+}
+
+.lørdag-overskrift {
+  font-family: "Inria Serif", serif;
+  font-weight: 700;
+  font-style: normal;
+  margin-top: 100px;
+}
+
+.lørdag-opskrift {
+  font-family: "Inria Serif", serif;
+  font-weight: 400;
+  font-style: normal;
+  line-height: 30px;
+  margin-right: 100px;
+}
+
+.søndag-overskrift {
+  font-family: "Inria Serif", serif;
+  font-weight: 700;
+  font-style: normal;
+  margin-top: 100px;
+}
+
+.søndag-opskrift {
+  font-family: "Inria Serif", serif;
+  font-weight: 400;
+  font-style: normal;
+  line-height: 30px;
+}
+
+/************************** SE MADPLAN BILLEDER *****************/
+
+.indkøbsvogn {
+  margin-top: 0;
+  border: #efecdc;
+  border-style: solid;
+  border-width: 5px;
+}
+
+.indkøb {
+  margin-top: 100px;
+  border: #efecdc;
+  border-style: solid;
+  border-width: 5px;
+}
+
+.pasta-med-feta {
+  margin-top: 120px;
+  border: #efecdc;
+  border-style: solid;
+  border-width: 5px;
+}
+
+.koteletter {
+  margin-top: 120px;
+  border: #efecdc;
+  border-style: solid;
+  border-width: 5px;
+}
+
+.banh-mi-1 {
+  margin-top: 120px;
+  border: #efecdc;
+  border-style: solid;
+  border-width: 5px;
+}
+
+.banh-mi-2 {
+  margin-top: 600px;
+  border: #efecdc;
+  border-style: solid;
+  border-width: 5px;
+}
+
+.tærte {
+  margin-top: 120px;
+  border: #efecdc;
+  border-style: solid;
+  border-width: 5px;
+}
+
+.rød-karry {
+  margin-top: 120px;
+  border: #efecdc;
+  border-style: solid;
+  border-width: 5px;
+}
+
+.pastasalat {
+  margin-top: 120px;
+  border: #efecdc;
+  border-style: solid;
+  border-width: 5px;
+}
+
+.pizza {
+  margin-top: 120px;
+  border: #efecdc;
+  border-style: solid;
+  border-width: 5px;
+}
+
+/************** opdelende streger **************/
+
+.streg1 {
+  border: none;
+  height: 2px;
+  background-color: #2a532b;
+  width: 100%;
+  margin-top: 50px;
+}
+
+.streg2 {
+  border: none;
+  height: 2px;
+  background-color: #2a532b;
+  width: 100%;
+  margin-top: 50px;
+}
+
+.streg3 {
+  border: none;
+  height: 2px;
+  background-color: #2a532b;
+  width: 100%;
+  margin-top: 50px;
+}
+
+.streg4 {
+  border: none;
+  height: 2px;
+  background-color: #2a532b;
+  width: 100%;
+  margin-top: 50px;
+}
+
+.streg5 {
+  border: none;
+  height: 2px;
+  background-color: #2a532b;
+  width: 100%;
+  margin-top: 50px;
+}
+
+.streg6 {
+  border: none;
+  height: 2px;
+  background-color: #2a532b;
+  width: 100%;
+  margin-top: 50px;
+}
+
+.streg7 {
+  border: none;
+  height: 2px;
+  background-color: #2a532b;
+  width: 100%;
+  margin-top: 50px;
+}
+
+.tilbage-til-top {
+  justify-self: center;
+  background-color: #fffed0; /* farve på boksen */
+  border: solid; /* kantlinje */
+  border-color: #2a532b;
+  border-width: 2px;
+  padding: 20px; /* luft inde i boksen */
+  width: 400px; /* bredde */
+  height: 80px; /* højde */
+  margin: 20px auto; /* centrér på siden */
+  text-align: left;
+  margin-top: 60px;
+  text-decoration: none;
+  font-size: 2rem;
+  letter-spacing: 5px;
+  color: #2a532b;
+  font-family: "Inria Serif", serif;
+  font-weight: 700;
+  font-style: normal;
+  cursor: pointer;
+
+  background-image: url("/images/sort-pil-op.webp");
+  background-repeat: no-repeat;
+  background-position: right 10px center; /* placering */
+  background-size: 40px;
+  padding-right: 30px; /* plads til pilen */
+}
+
+/************** OPSKRIFTER SIDE ****************/
+
+.opskrifter-grøn-kasse {
+  background-color: #2a532b; /* farve på boksen */
+  border: solid; /* kantlinje */
+  border-color: #efecdc;
+  border-width: 5px;
+  padding: 20px; /* luft inde i boksen */
+  width: min(95%, 1400px); /* responsive bredde */
+  height: auto; /* lad indhold bestemme højde */
+  margin: 20px auto; /* centrér på siden */
+  text-align: center;
+  margin-top: 70px;
+}
+
+.opskrifter-overskrift {
+  font-size: 3rem;
+  color: white;
+  letter-spacing: 15px;
+  font-weight: 100;
+  font-family: "Inria Serif", serif;
+  font-weight: 400;
+  font-style: normal;
+  justify-self: center;
+}
+
+/* Responsive mobile tweaks */
+@media screen and (max-width: 800px) {
+  .menu {
+    display: none;
+  }
+  .burger {
+    display: block;
+    background-color: transparent;
+    border: 0;
+    position: absolute;
+    top: 18px;
+    left: 18px; /* move to top-left */
+    z-index: 40;
+  }
+
+  /* make burger easier to spot and tap */
+  .burger {
+    width: 44px;
+    height: 44px;
+    padding: 8px;
+    border-radius: 6px;
+    background: rgba(255, 255, 255, 0.9);
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.12);
+  }
+
+  .burger.active .line:nth-child(1) {
+    transform: rotate(45deg) translate(5px, 5px);
+    transition: 0.2s linear;
+  }
+
+  .burger.active .line:nth-child(2) {
+    opacity: 0;
+    transition: 0.15s linear;
+  }
+
+  .burger.active .line:nth-child(3) {
+    transform: rotate(-45deg) translate(5px, -5px);
+    transition: 0.2s linear;
+  }
+
+  /* remove left offset for lines on small screens so they are visible inside the button */
+  .burger .line {
+    margin-left: 0;
+    margin-bottom: 5px;
+  }
+
+  nav.active .menu {
+    display: block;
+    background-color: #ffffff;
+    position: absolute;
+    top: 94px;
+    left: 0;
+    width: 100%;
+    box-shadow: 0 10px 10px rgba(0, 0, 0, 0.1);
+    z-index: 1;
+  }
+
+  nav.active .menu li {
+    margin: 10px 20px;
+  }
+
+  nav.active .menu a {
+    font-size: 1rem;
+    text-align: center;
+  }
+
+  .menu {
+    display: none;
+  }
+  .burger {
+    display: block;
+    background-color: transparent;
+    border: 0;
+  }
+  .burger.active .line:nth-child(1) {
+    transform: rotate(45deg) translate(5px, 5px);
+    transition: 0.2s linear;
+  }
+
+  .burger.active .line:nth-child(2) {
+    opacity: 0;
+    transition: 0.15s linear;
+  }
+
+  .burger.active .line:nth-child(3) {
+    transform: rotate(-45deg) translate(5px, -5px);
+    transition: 0.2s linear;
+  }
+
+  nav.active .menu {
+    display: block;
+    background-color: #ffffff;
+    position: absolute;
+    top: 94px;
+    left: 0;
+    width: 100%;
+    box-shadow: 0 10px 10px rgba(0, 0, 0, 0.1);
+    z-index: 1;
+  }
+
+  nav.active .menu li {
+    margin: 10px 20px;
+  }
+
+  nav.active .menu a {
+    font-size: 24px;
+    text-align: left;
+  }
+
+  .logo {
+    max-width: 120px;
+  }
+
+  .sociale-ikoner {
+    top: 18px;
+    right: 18px;
+  }
+
+  /* hide large social icons on mobile to unclutter header */
+  /* show social icons on mobile at top-right, smaller */
+  .sociale-ikoner {
+    display: flex;
+    top: 12px;
+    right: 12px;
+    gap: 8px;
+    z-index: 35;
+  }
+
+  .sociale-ikoner img {
+    width: 28px;
+    height: auto;
+  }
+
+  .forside-overskrift {
+    font-size: 1.6rem;
+    letter-spacing: 2px;
+  }
+
+  .er-du-træt-af-havregryn {
+    font-size: 1rem;
+    padding: 8px;
+  }
+
+  .opskrifter-boks {
+    padding: 16px;
+  }
+
+  .opskrift-liste-træning,
+  .opskrift-liste-vegetarisk,
+  .opskrift-liste-densoedetand,
+  .opskrift-liste-7verdenshjoerner,
+  .opskrift-liste-vegansk {
+    font-size: 1rem;
+  }
+
+  .madplan-for-uge-40 {
+    font-size: 1.4rem;
+    letter-spacing: 2px;
+  }
+
+  .madplan-for-uge-40-bokse h2,
+  .madplan-for-uge-40-bokse h3 {
+    margin-top: 0;
+    font-size: 0.95rem;
+  }
+
+  .burger {
+    display: block;
+  }
+
+  .navbar ul {
+    display: none;
+  }
+
+  .navbar.active ul {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    background: white;
+    /* Make the dropdown full-viewport so it doesn't sit inside the centered nav container */
+    position: fixed;
+    left: 0;
+    top: 80px;
+    width: 100vw;
+    max-width: 100vw;
+    padding: 10px 20px;
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.08);
+    z-index: 9999;
+    pointer-events: auto; /* ensure links are clickable */
+  }
+
+  /* Mobile menu alignment: left-align links and remove wide paddings/separators */
+
+  /* remove extra horizontal padding from list items so text can sit left */
+  .navbar.active ul {
+    padding: 0; /* full-width dropdown, no inner offset */
+  }
+
+  .navbar.active ul li {
+    padding: 12px 18px; /* vertical spacing + small horizontal gap */
+  }
+
+  /* force links to align left and use larger readable text on mobile */
+  .navbar.active ul a,
+  .navbar a,
+  .menu a {
+    text-align: left !important;
+    padding-left: 6px !important;
+    font-size: 1.6rem !important;
+    color: #111 !important;
+  }
+
+  /* hide the vertical separator lines on mobile */
+  .navbar li:not(:last-child)::after {
+    display: none !important;
+  }
+
+  /* Hover/focus effect for menu links (burger + regular nav) */
+  .navbar a,
+  .navbar.active ul a,
+  .menu a {
+    transition: color 160ms ease, background-color 160ms ease;
+  }
+
+  .navbar a:hover,
+  .navbar a:focus,
+  .navbar.active ul a:hover,
+  .navbar.active ul a:focus,
+  .menu a:hover,
+  .menu a:focus {
+    color: #870000 !important; /* rød */
+  }
+  /* Mobile styling for Om BrokeBites page: force single-column, image centered, text below */
+  .om-brokebites-grid {
+    display: block; /* avoid any grid/column behavior */
+    padding: 12px 14px;
+    box-sizing: border-box;
+  }
+
+  /* Stronger selector to override desktop margins */
+  .om-brokebites-grid .mig,
+  .om-brokebites-grid img.mig {
+    display: block;
+    width: 100%;
+    max-width: 520px;
+    margin: 0 auto 14px auto !important; /* center and push text below */
+    border: 8px solid #f1e0c9; /* light beige frame */
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+    border-radius: 6px;
+    height: auto;
+  }
+
+  /* Headings and body text appear as a readable left-aligned column under image */
+  .om-brokebites-grid .om-mig,
+  .om-brokebites-grid .brokebites-historie {
+    display: block;
+    width: 100%;
+    max-width: 520px;
+    margin: 6px auto 8px auto;
+    text-align: left;
+    font-family: "Inria Serif", serif;
+    font-weight: 700;
+    font-size: 1.05rem;
+  }
+
+  .om-brokebites-grid .om-mig-tekst,
+  .om-brokebites-grid .brokebites-historie-tekst {
+    display: block;
+    width: 100%;
+    max-width: 520px;
+    margin: 0 auto 18px auto;
+    text-align: left;
+    line-height: 1.6;
+    white-space: normal;
+  }
+
+  /* Narrow the green header to match screenshot but keep centered */
+  .om-brokebites-grøn-kasse {
+    width: min(92%, 520px);
+    margin: 12px auto;
+    padding: 10px 12px;
+  }
+
+  .om-brokebites-overskrift {
+    font-size: 1.6rem;
+    letter-spacing: 2px;
+  }
+
+  .opskrifter-grøn-kasse {
+    padding: 12px 14px;
+    margin-top: 40px;
+  }
+
+  .opskrifter-overskrift {
+    font-size: 1.6rem;
+    letter-spacing: 3px;
+    line-height: 1.1;
+    padding: 6px 0;
+  }
+}
+
+.opskrift-kort {
+  background-color: #fdf7f3;
+  border: 1px solid #efecdc;
+  border-width: 5px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  text-align: center;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  cursor: pointer;
+}
+
+.opskrift-kort img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+/* Zoom-effekt ved hover */
+.opskrift-kort:hover img {
+  transform: scale(1.05);
+}
+
+.opskrift-kort h3 {
+  background-color: #ffd8d8;
+  color: #000000;
+  font-family: "Inria Serif", serif;
+  font-weight: 700;
+  font-style: normal;
+  font-size: 1rem;
+  letter-spacing: 1px;
+  padding: 10px 0;
+  margin: 0;
+  text-transform: uppercase;
+}
+
+/*************** MADPLANER SIDE ***************/
+
+.madplaner-grøn-kasse {
+  background-color: #2a532b; /* farve på boksen */
+  border: solid; /* kantlinje */
+  border-color: #efecdc;
+  border-width: 5px;
+  padding: 20px; /* luft inde i boksen */
+  width: min(95%, 1400px); /* responsive bredde */
+  height: auto; /* lad indhold bestemme højde */
+  margin: 20px auto; /* centrér på siden */
+  text-align: center;
+  margin-top: 70px;
+}
+
+.madplaner-overskrift {
+  font-size: 3rem;
+  color: white;
+  letter-spacing: 15px;
+  font-weight: 100;
+  font-family: "Inria Serif", serif;
+  font-weight: 400;
+  font-style: normal;
+  justify-self: center;
+}
+
+/* Mobile tweaks for madplaner header box */
+@media (max-width: 800px) {
+  .madplaner-grøn-kasse {
+    padding: 12px 14px;
+    margin-top: 40px;
+  }
+
+  .madplaner-overskrift {
+    font-size: 1.6rem;
+    letter-spacing: 3px;
+    line-height: 1.1;
+    padding: 6px 0;
+  }
+}
+
+.var-der-en-specifik-madplan {
+  font-weight: 100;
+  margin: 40px;
+  text-align: center;
+  font-family: "Inria Serif", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.madplan-billeder {
+  position: relative;
+  overflow: hidden;
+  border: 4px solid #f1e0c9;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  cursor: pointer;
+}
+
+.madplan-billeder img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  transition: transform 0.4s ease;
+  object-fit: cover;
+}
+
+/* Zoom-effekt ved hover */
+.madplan-billeder:hover img {
+  transform: scale(1.05);
+}
+
+/* Overlay */
+.overlay {
+  position: absolute;
+  inset: 0; /* = top: 0; right: 0; bottom: 0; left: 0; */
+  background-color: rgba(255, 255, 255, 0.6);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #2a532b;
+  font-family: "Inria Serif", serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 3rem;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  z-index: 2; /* vigtigt! sørger for at overlay er foran billedet */
+}
+
+/* Gør overlay synligt ved hover */
+.madplan-billeder:hover .overlay {
+  opacity: 1;
+}
+
+.se-tidligere {
+  background-color: #fffed0; /* farve på boksen */
+  border: solid; /* kantlinje */
+  border-color: #2a532b;
+  border-width: 2px;
+  padding: 20px; /* luft inde i boksen */
+  width: 400px; /* bredde */
+  height: 80px; /* højde */
+  margin: 20px auto; /* centrér på siden */
+  text-align: left;
+  margin-top: 60px;
+  text-decoration: none;
+  font-size: 2rem;
+  letter-spacing: 5px;
+  color: #2a532b;
+  font-family: "Inria Serif", serif;
+  font-weight: 700;
+  font-style: normal;
+  cursor: pointer;
+
+  background-image: url("/images/sort_pil.webp");
+  background-repeat: no-repeat;
+  background-position: right 40px center; /* placering */
+  background-size: 40px;
+  padding-right: 30px; /* plads til pilen */
+}
+
+/************* GODE SPARETIPS SIDE **************/
+
+.gode-sparetips-grøn-kasse {
+  background-color: #2a532b; /* farve på boksen */
+  border: solid; /* kantlinje */
+  border-color: #efecdc;
+  border-width: 5px;
+  padding: 20px; /* luft inde i boksen */
+  width: min(95%, 1400px); /* responsive bredde */
+  height: auto; /* lad indhold bestemme højde */
+  margin: 20px auto; /* centrér på siden */
+  text-align: center;
+  margin-top: 70px;
+}
+
+.sparetips-overskrift {
+  font-size: 3rem;
+  color: white;
+  letter-spacing: 15px;
+  font-weight: 100;
+  font-family: "Inria Serif", serif;
+  font-weight: 400;
+  font-style: normal;
+  justify-self: center;
+}
+
+/* Mobile tweaks for gode-sparetips header box */
+@media (max-width: 800px) {
+  .gode-sparetips-grøn-kasse {
+    padding: 12px 14px;
+    margin-top: 40px;
+  }
+
+  .sparetips-overskrift {
+    font-size: 1.6rem;
+    letter-spacing: 3px;
+    line-height: 1.1;
+    padding: 6px 0;
+  }
+}
+
+.her-har-jeg-samlet {
+  font-weight: 100;
+  margin: 40px;
+  text-align: center;
+  font-family: "Inria Serif", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.indkøb-og-planlægning {
+  font-family: "Inria Serif", serif;
+  font-weight: 700;
+  font-style: normal;
+  font-size: 1.2rem;
+  margin: 40px;
+}
+
+.indkøb-og-planlægning-tekst {
+  font-family: "Inria Serif", serif;
+  font-weight: 400;
+  font-style: normal;
+  margin: 40px;
+  margin-top: 70px;
+  line-height: 30px;
+}
+
+.madlavning-og-opskrifter {
+  font-family: "Inria Serif", serif;
+  font-weight: 700;
+  font-style: normal;
+  font-size: 1.2rem;
+  margin: 40px;
+  margin-top: 80px;
+}
+
+.madlavning-og-opskrifter-tekst {
+  font-family: "Inria Serif", serif;
+  font-weight: 400;
+  font-style: normal;
+  margin: 40px;
+  margin-top: 110px;
+  line-height: 30px;
+}
+
+.budget-og-økonomi {
+  font-family: "Inria Serif", serif;
+  font-weight: 700;
+  font-style: normal;
+  font-size: 1.2rem;
+  margin: 40px;
+  margin-top: 80px;
+}
+
+.budget-og-økonomi-tekst {
+  font-family: "Inria Serif", serif;
+  font-weight: 400;
+  font-style: normal;
+  margin: 40px;
+  margin-top: 70px;
+  line-height: 30px;
+  margin-top: 110px;
+}
+
+.smarte-studievaner {
+  font-family: "Inria Serif", serif;
+  font-weight: 700;
+  font-style: normal;
+  font-size: 1.2rem;
+  margin: 40px;
+  margin-top: 80px;
+}
+
+.smarte-studievaner-tekst {
+  font-family: "Inria Serif", serif;
+  font-weight: 400;
+  font-style: normal;
+  margin: 40px;
+  margin-top: 70px;
+  line-height: 30px;
+  margin-top: 110px;
+}
+
+.bonus {
+  font-family: "Inria Serif", serif;
+  font-weight: 700;
+  font-style: normal;
+  font-size: 1.2rem;
+  margin: 40px;
+  margin-top: 80px;
+}
+
+.bonus-tekst {
+  font-family: "Inria Serif", serif;
+  font-weight: 400;
+  font-style: normal;
+  margin: 40px;
+  margin-top: 70px;
+  line-height: 30px;
+  margin-top: 110px;
+}
+
+/******************* BILLEDER *****************/
+
+.planlægning {
+  margin: 40px;
+  width: 600px;
+  height: auto;
+  justify-self: end;
+  margin-top: 150px;
+  border: #efecdc;
+  border-style: solid;
+  border-width: 5px;
+}
+
+.madlavning {
+  margin: 40px;
+  width: 600px;
+  height: auto;
+  justify-self: end;
+  margin-top: 170px;
+  border: #efecdc;
+  border-style: solid;
+  border-width: 5px;
+}
+
+.budget {
+  margin: 40px;
+  width: 600px;
+  height: auto;
+  justify-self: end;
+  margin-top: 190px;
+  border: #efecdc;
+  border-style: solid;
+  border-width: 5px;
+}
+
+.studievaner {
+  margin: 40px;
+  width: 600px;
+  height: auto;
+  justify-self: end;
+  margin-top: 170px;
+  border: #efecdc;
+  border-style: solid;
+  border-width: 5px;
+}
+
+.bonus-miljø {
+  margin: 40px;
+  width: 600px;
+  height: auto;
+  justify-self: end;
+  margin-top: 170px;
+  border: #efecdc;
+  border-style: solid;
+  border-width: 5px;
+}
+
+/****************** OPDELENDE STREGER ***************/
+
+.første-streg {
+  border: none;
+  height: 2px;
+  background-color: #2a532b;
+  width: 1400px;
+  margin-top: 50px;
+  margin: 40px;
+}
+
+.anden-streg {
+  border: none;
+  height: 2px;
+  background-color: #2a532b;
+  width: 1400px;
+  margin-top: 50px;
+  margin: 40px;
+}
+
+.tredje-streg {
+  border: none;
+  height: 2px;
+  background-color: #2a532b;
+  width: 1400px;
+  margin-top: 50px;
+  margin: 40px;
+}
+
+.fjerde-streg {
+  border: none;
+  height: 2px;
+  background-color: #2a532b;
+  width: 1400px;
+  margin-top: 50px;
+  margin: 40px;
+}
+
+/******************** OM BROKEBITES SIDE *****************/
+
+.om-brokebites-grøn-kasse {
+  background-color: #2a532b; /* farve på boksen */
+  border: solid; /* kantlinje */
+  border-color: #efecdc;
+  border-width: 5px;
+  padding: 20px; /* luft inde i boksen */
+  width: min(95%, 1400px); /* responsive bredde */
+  height: auto; /* lad indhold bestemme højde */
+  margin: 20px auto; /* centrér på siden */
+  text-align: center;
+  margin-top: 70px;
+}
+
+.om-brokebites-overskrift {
+  font-size: 3rem;
+  color: white;
+  letter-spacing: 15px;
+  font-weight: 100;
+  font-family: "Inria Serif", serif;
+  font-weight: 400;
+  font-style: normal;
+  justify-self: center;
+}
+
+/* Mobile tweaks for om-brokebites header box */
+@media (max-width: 800px) {
+  .om-brokebites-grøn-kasse {
+    padding: 12px 14px;
+    margin-top: 40px;
+  }
+
+  .om-brokebites-overskrift {
+    font-size: 1.6rem;
+    letter-spacing: 3px;
+    line-height: 1.1;
+    padding: 6px 0;
+  }
+}
+
+.mig {
+  margin: 40px;
+  border: solid; /* kantlinje */
+  border-color: #efecdc;
+  border-width: 5px;
+}
+
+.om-mig {
+  font-family: "Inria Serif", serif;
+  font-weight: 700;
+  font-style: normal;
+  margin: 40px;
+}
+
+.om-mig-tekst {
+  font-family: "Inria Serif", serif;
+  font-weight: 400;
+  font-style: normal;
+  margin: 40px;
+  line-height: 30px;
+  margin-top: -50px;
+}
+
+.brokebites-historie {
+  font-family: "Inria Serif", serif;
+  font-weight: 700;
+  font-style: normal;
+  margin: 40px;
+  margin-top: -30px;
+}
+
+.brokebites-historie-tekst {
+  font-family: "Inria Serif", serif;
+  font-weight: 400;
+  font-style: normal;
+  margin: 40px;
+  line-height: 30px;
+  margin-top: -50px;
+}
+
+/***************** TØM KØLESKABET SIDE *****************/
+
+.tøm-køleskabet-grøn-kasse {
+  background-color: #2a532b; /* farve på boksen */
+  border: solid; /* kantlinje */
+  border-color: #efecdc;
+  border-width: 5px;
+  padding: 20px; /* luft inde i boksen */
+  width: min(95%, 1400px); /* responsive bredde */
+  height: auto; /* lad indhold bestemme højde */
+  margin: 20px auto; /* centrér på siden */
+  text-align: center;
+  margin-top: 70px;
+}
+
+.tøm-køleskabet-overskrift {
+  font-size: 3rem;
+  color: white;
+  letter-spacing: 15px;
+  font-weight: 100;
+  font-family: "Inria Serif", serif;
+  font-weight: 400;
+  font-style: normal;
+  justify-self: center;
+}
+
+/* Mobile tweaks for tøm køleskabet header box */
+@media (max-width: 800px) {
+  .tøm-køleskabet-grøn-kasse {
+    padding: 12px 14px;
+    margin-top: 40px;
+  }
+
+  .tøm-køleskabet-overskrift {
+    font-size: 1.6rem;
+    letter-spacing: 3px;
+    line-height: 1.1;
+    padding: 6px 0;
+  }
+}
+
+.skal-du-have-brugt {
+  font-weight: 100;
+  margin: 40px;
+  text-align: center;
+  font-family: "Inria Serif", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.tøm-køleskabet-boks {
+  border-style: solid;
+  border-color: #555;
+  border-width: 0.5px;
+  height: auto; /* allow content to determine height */
+  margin: 20px auto;
+  padding: 20px; /* keep inner content inside the box */
+}
+
+.søgefelt {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  max-width: 600px; /* constrain on large screens */
+  height: fit-content;
+  background: #fffed0;
+  border-radius: 50px;
+  padding: 5px 10px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  border-style: solid;
+  border-color: #efecdc;
+  border-width: 3px;
+  margin: 36px 0 20px; /* left-aligned on desktop: top / sides / bottom */
+}
+
+.søgefelt input {
+  flex: 1;
+  border: none;
+  background: transparent;
+  padding: 10px;
+  font-size: 20px;
+  outline: none;
+  font-family: "Quicksand", sans-serif;
+  font-weight: 300;
+  font-style: normal;
+  padding-left: 50px;
+  background-image: url(/images/søgeikon.webp);
+  background-repeat: no-repeat;
+  background-size: 30px;
+  background-position: left;
+}
+
+@media (max-width: 800px) {
+  .tøm-køleskabet-boks {
+    padding: 12px;
+    margin: 12px;
+  }
+
+  .søgefelt {
+    max-width: 95%;
+    border-radius: 36px;
+    padding: 6px 10px;
+    margin: 24px auto 12px; /* center horizontally on small screens */
+  }
+
+  .søgefelt input {
+    font-size: 16px;
+    padding-left: 44px;
+  }
+}
+
+.søgefelt button {
+  border: none;
+  background: #a8c7c7;
+  color: white;
+  padding: 8px 14px;
+  border-radius: 20px;
+  cursor: pointer;
+  transition: background 0.3s;
+  font-family: "Quicksand", sans-serif;
+  font-weight: 300;
+  font-style: normal;
+  font-size: 20px;
+}
+
+.søgefelt button:hover {
+  background: #ffd8d8;
+}
+
+.sådan-søger-du {
+  font-family: "Inria Serif", serif;
+  font-weight: 700;
+  font-style: normal;
+  margin: 40px;
+  font-size: 1.5rem;
+}
+
+.ingredienser {
+  font-family: "Inria Serif", serif;
+  font-weight: 700;
+  font-style: normal;
+  margin: 40px;
+  font-size: 1.2rem;
+}
+
+.ingredienser-tekst {
+  font-family: "Inria Serif", serif;
+  font-weight: 400;
+  font-style: normal;
+  margin: 40px;
+  line-height: 25px;
+  margin-top: -30px;
+}
+
+.udelad-ingredienser {
+  font-family: "Inria Serif", serif;
+  font-weight: 700;
+  font-style: normal;
+  font-size: 1.2rem;
+  margin: 40px;
+  margin-top: -40px;
+}
+
+.udelad-ingredienser-tekst {
+  font-family: "Inria Serif", serif;
+  font-weight: 400;
+  font-style: normal;
+  margin: 40px;
+  line-height: 25px;
+  margin-top: -110px;
+}
+
+.typer-af-retter {
+  font-family: "Inria Serif", serif;
+  font-weight: 700;
+  font-style: normal;
+  font-size: 1.2rem;
+  margin: 40px;
+  margin-top: -60px;
+}
+
+.typer-af-retter-tekst {
+  font-family: "Inria Serif", serif;
+  font-weight: 400;
+  font-style: normal;
+  margin: 40px;
+  line-height: 25px;
+  margin-top: -130px;
+}
+
+/***************** footer *************/
+
+.footer {
+  background-color: #efecdc; /* lys beige baggrund som resten af siden */
+  border-top: 1px solid #2a532b; /* tynd mørkegrøn linje */
+  padding: 40px 20px;
+  text-align: center;
+  font-family: "Georgia", serif;
+  color: #2f3d2f;
+}
+
+.footer-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+
+.footer-logo img {
+  width: 150px;
+  height: auto;
+  justify-self: center;
+  margin-bottom: 20px;
+  border-color: #2a532b;
+  box-shadow: 5px 10px 10px rgba(76, 75, 75, 0.1);
+}
+
+.footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+.footer-links a {
+  color: #2f3d2f;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s ease;
+  font-family: "Inria Serif", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.footer-links a:hover {
+  color: #8b6d5c; /* lidt brun/rosa tone som matcher designet */
+}
+
+.footer-socials img {
+  height: 25px; /* styrer kun højden */
+  width: auto;
+  margin: 0 8px;
+  transition: opacity 0.3s ease;
+}
+
+.footer-socials img:hover {
+  opacity: 0.7;
+}
+
+.footer-socials {
+  display: flex;
+  justify-content: center; /* centrerer ikonerne vandret */
+  gap: 15px; /* afstand mellem ikonerne */
+  margin-top: 10px;
+}
+
+.footer-socials a {
+  display: inline-block;
+}
+
+.footer p {
+  font-size: 14px;
+  margin-top: 10px;
+  color: #555;
+  font-family: "Inria Serif", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+/**************** MOBILVERSION ***************/
+
+@media (max-width: 840px) {
+  img,
+  video {
+    max-width: 100%;
+    height: auto;
+  }
+}
+
+/* Emergency CSS reset to ensure styles work */
+body {
+  background-color: white !important;
+}
+
+.footer {
+  background-color: #efecdc !important;
+  border-top: 1px solid #2a532b !important;
+  padding: 40px 20px !important;
+  text-align: center !important;
+  display: block !important;
+}
+
+.tøm-køleskabet-grøn-kasse,
+.madplaner-grøn-kasse,
+.gode-sparetips-grøn-kasse,
+.om-brokebites-grøn-kasse {
+  background-color: #2a532b !important;
+  border: 5px solid #efecdc !important;
+  padding: 20px !important;
+  margin: 20px auto !important;
+  text-align: center !important;
+  display: block !important;
+}
