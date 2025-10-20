@@ -1062,7 +1062,7 @@ main {
   height: auto; /* lad indhold bestemme højde */
   margin: 20px auto; /* centrér på siden */
   text-align: center;
-  margin-top: 70px;
+  margin-top: 20px;
 }
 
 .opskrifter-overskrift {
